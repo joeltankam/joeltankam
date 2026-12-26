@@ -5,17 +5,17 @@
   <a href="https://www.linkedin.com/in/joeltankam/">LinkedIn</a>
 </p>
 
-## Real-time market data at Société Générale CIB
-
-I lead the rewrite of a real-time market data platform that spans multiple cloud providers. I help design the cloud architecture, build .NET microservices and ASP.NET Core APIs, and own the CI/CD pipelines that deploy our services to Kubernetes.
-
-Previously, I led a cross-team migration to .NET Core, built tools to automate builds and deployments, and mentored engineers through the transition.
-
 ## Personal projects and open source
 
-I’m passionate about the .NET ecosystem and runtime internals. My personal projects also give me room to explore distributed systems, concurrency, and software performance.
+I’m passionate, kind of, about the .NET ecosystem and runtime internals. My personal projects give me room to explore some fun stuff — distributed systems, concurrency, software performance, etc. Mostly fun personal projects, often private, nothing too serious. 
 
 I also try to contribute to open source projects whenever I can.
+
+## Real-time market data at Société Générale CIB
+
+I lead the work on a real-time market data platform that spans multiple cloud providers. I help design the cloud architecture, build .NET microservices and ASP.NET Core APIs, and own the CI/CD pipelines that deploy our services to Kubernetes.
+
+Previously, worked on SRE and developer tools.
 
 ## Featured project &nbsp; / &nbsp; [Cassy](https://github.com/joeltankam/Cassy)
 

@@ -15,7 +15,7 @@ Previously, I led a cross-team migration to .NET Core, built tools to automate b
 
 I’m passionate about the .NET ecosystem and runtime internals. My personal projects also give me room to explore distributed systems, concurrency, and software performance.
 
-When I build developer tools, I pay particular attention to what the API promises, how the defaults behave under load, and how easily someone else can reproduce a failure. I also try to contribute to open source projects whenever I can.
+I also try to contribute to open source projects whenever I can.
 
 ## Featured project &nbsp; / &nbsp; [Cassy](https://github.com/joeltankam/Cassy)
 
@@ -32,4 +32,4 @@ options.Pipeline.EnqueueTimeout = TimeSpan.FromMilliseconds(50);
 
 [Run the example ↗](https://github.com/joeltankam/Cassy#quick-start) &nbsp; · &nbsp; [Explore the delivery pipeline ↗](https://github.com/joeltankam/Cassy/blob/master/docs/pipeline.md)
 
-For new APIs, I built [dotnet-template](https://github.com/joeltankam/dotnet-template), a .NET 10 API starter with build-time analyzers, container publishing, and CI.
+For new APIs, I built [dotnet-template](https://github.com/joeltankam/dotnet-template), a .NET API starter with build-time analyzers, container publishing, and CI.
